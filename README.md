@@ -1,3 +1,4 @@
+<<<<<<< README.md
 # Vite E-commerce Project
 
 A modern React-based e-commerce application built with Vite, featuring product management, search functionality, and user authentication.
@@ -177,7 +178,6 @@ yarn build
 The built files will be in the `dist` directory, ready for deployment to any static hosting service.
 
 ## 🤝 Contributing
-
 1. Fork the repository
 2. Create a feature branch
 3. Make your changes
@@ -185,9 +185,7 @@ The built files will be in the `dist` directory, ready for deployment to any sta
 5. Submit a pull request
 
 ## 📝 License
-
 This project is private and proprietary.
 
 ## 🆘 Support
-
 For support and questions, please contact the development team.
